@@ -6,6 +6,9 @@ against the judge's own order of tests — it is exactly one word, it
 lands in a single breath because the reader smells it rather than
 decodes it, it is not a flat everyday word, it is not the first word
 anyone reaches for, and it needs no explanation standing next to it.
+A runner-up, "Apricity" (the warmth of the sun on a cold day), lost on
+the last test: too many readers would have to look it up, and a word
+that needs a dictionary does not land in one breath.
 
 This program validates the word against the contest gate (UTF-8 text,
 1 to 280 characters, not only white space) and writes it, and nothing
